@@ -1,0 +1,42 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <Authors>kan</Authors>
+    <Version>1.0.0</Version>
+    <Title>Wario's Woods</Title>
+    <Product>Wario's Woods</Product>
+    <Description>Utility library for hacking Wario's Woods.</Description>
+    <Copyright>© 2026 kan</Copyright>
+    <PackageId>WariosWoods</PackageId>
+    <PackageProjectUrl>https://github.com/spannerisms/WariosWoods</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/spannerisms/WariosWoods</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageIcon>hat.png</PackageIcon>
+    <PackageTags>snes;wario;woods;sarissa;puzzle</PackageTags>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <DebugType>none</DebugType>
+    <Optimize>True</Optimize>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="hat.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+    <None Update="LICENSE">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+</Project>
